@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"> 
+    <head>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ping pong game</title>  
+    <style>
+        body{
+            background-color: lightgrey;
+        }
+        #pong{
+            border: 5px solid black;
+            position: absolute;
+            margin: auto;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;;
+        }
+        h1{
+            text-align: center;
+            font-size: 30px;
+            font-family: algerian;
+            color: brown;
+            text-shadow: 2px 2px 2px black;
+            text-decoration: underline;
+            text-transform: uppercase;
+        }
+        
+        
+
+    </style>      
+    </head>
+    <body>
+        <h1>ping pong game</h1>
+        <canvas id="pong" width="500" height="400">
+            <display:grid>
+                <button onclick="resetGame()">Reset Game</button>
+            </canvas>
+        <script type="text/javascript" src="pong.js"></script>
+        </body>
+    </html>
